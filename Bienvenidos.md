@@ -1,0 +1,1 @@
+El Hacktoberfest® Barranquilla es un evento que sentíamos que teníamos que celebrar, porque el Open Source está cambiando el mundo del Software desde hace varios años y Ideaware ha sido testigo y protagonista de este cambio, por eso este sábado 19 de Octubre celebraremos que el mundo del Software es abierto y todos podemos ser parte activa de este.
