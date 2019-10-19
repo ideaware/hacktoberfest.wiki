@@ -4,4 +4,4 @@ Puedes empezar por [leer la descripción del evento](https://github.com/ideaware
 
 También tenemos un listado de repositorios sugeridos a los cuales contribuir.
 
-Finalmente, puedes [ver los desafíos enlaces relevantes al evento](https://github.com/ideaware/hacktoberfest/wiki/Recursos).
+Finalmente, puedes [ver los enlaces relevantes al evento](https://github.com/ideaware/hacktoberfest/wiki/Recursos).
