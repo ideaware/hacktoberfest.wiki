@@ -6,3 +6,4 @@ Este es un listado de repositorios recomendados para que participes del evento y
 - [EBWiki](https://github.com/EBWiki/EBWiki)
 - [Linux is Free](https://github.com/gnuself/linux-is-free)
 - [Monica HQ, PHP](https://github.com/monicahq/monica)
+- [SyntaxFM](https://github.com/wesbos/Syntax)
