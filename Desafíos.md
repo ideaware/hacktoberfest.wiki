@@ -24,5 +24,5 @@ Incluye una instrucción que lea todos los archivos MD con el formato especifica
 ## Desafío _Make a Picture_ `Senior` 😎
 Incluye una instrucción que reciba una cadena de texto y genere una imagen de 1:1 de 300px y retorne un array de bites. 
 
-## Desafío _Automatize Image Generation_ `Master Blaster` 🐱‍👤
+## Desafío _Automatize Image Generation_ `Master Blaster` 🦸‍♂️ 🐱‍👤
 Utiliza cualquiera de las implementaciones que generan las imágenes y automatiza el proceso haciendo un PR por cada imágen generada. Luego agrega un bloque HTML en la página de hacktoberfest y mostrando la imágen 💪
