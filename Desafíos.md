@@ -18,5 +18,6 @@ Ejemplo:
 ```
 Javascript_TresIguales.MD
 #Javascript #JS #Programing #Hacktoberfest
-```
 Los tres iguales fuerzan la validación de tipos
+```
+
